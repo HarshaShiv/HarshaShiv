@@ -1,51 +1,48 @@
-# Hi there, I'm Harsha Vardhini Sivakumar👋
+# Hi there, I'm Harsha Vardhini Sivakumar 👋
 
-🎓 AI & Data Analytics Graduate from Durham College
-
-💻 Aspiring Data Engineer passionate about building scalable data pipelines and cloud-based data solutions.
+💻 AI & Data Analytics Graduate focused on Data Engineering, cloud technologies, and building scalable data solutions.
 
 ---
+## 🚀 About Me
 
-## About Me
-
-- 🌱 Currently learning Data Engineering
-- 🐍 Python | SQL | PostgreSQL
-- ☁️ Azure
-- ⚡ ETL Pipelines
-- 📊 Power BI
-- 🔄 Git & GitHub
-- 🎯 Actively building real-world Data Engineering projects
+- 🎓 AI & Data Analytics Graduate from Durham College
+- 🌱 Currently learning Data Engineering and Azure
+- 🐍 Working with Python, SQL, and PostgreSQL
+- ⚡ Interested in ETL Pipelines and Cloud Data Engineering
+- 📊 Experienced with Power BI and Data Analytics
+- 🎯 Building real-world Data Engineering projects
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages**
+### Languages
 - Python
 - SQL
 
-**Databases**
+### Databases
 - PostgreSQL
 - MySQL
 
-**Cloud**
+### Cloud
 - Microsoft Azure
 
-**Tools**
+### Data Engineering
+- ETL
+- Data Modeling
+
+### Tools
 - Git
 - GitHub
 - Power BI
 - VS Code
 
 ---
+## 🚀 Currently Building
 
-## 📂 Current Building
-🚧 Retail Data Engineering Pipeline
-
-Upcoming Projects:
-- Azure Cloud Data Pipeline
-- Weather ETL Pipeline
-- MovieLens Data Warehouse
+- Retail Data Engineering Pipeline
+- Strengthening SQL & Python for Data Engineering
+- Learning Azure Data Services
 
 ---
 
