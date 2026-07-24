@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi there, I'm Harsha Vardhini Sivakumar👋
 
-<!--
-**HarshaShiv/HarshaShiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Analytics Graduate from Durham College
 
-Here are some ideas to get you started:
+💻 Aspiring Data Engineer passionate about building scalable data pipelines and cloud-based data solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- 🌱 Currently learning Data Engineering
+- 🐍 Python | SQL | PostgreSQL
+- ☁️ Azure
+- ⚡ ETL Pipelines
+- 📊 Power BI
+- 🔄 Git & GitHub
+- 🎯 Actively building real-world Data Engineering projects
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+- Python
+- SQL
+
+**Databases**
+- PostgreSQL
+- MySQL
+
+**Cloud**
+- Microsoft Azure
+
+**Tools**
+- Git
+- GitHub
+- Power BI
+- VS Code
+
+---
+
+## 📂 Current Building
+🚧 Retail Data Engineering Pipeline
+
+Upcoming Projects:
+- Azure Cloud Data Pipeline
+- Weather ETL Pipeline
+- MovieLens Data Warehouse
+
+---
+
+## 📫 Connect with Me
+
+LinkedIn:
+www.linkedin.com/in/harshasivakumar
+
+Email:
+harshasivakumar1420@email.com
